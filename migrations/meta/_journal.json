@@ -1,0 +1,13 @@
+{
+  "version": "1",
+  "dialect": "SQLite",
+  "entries": [
+    {
+      "idx": 1,
+      "version": "0001",
+      "when": 1720000000000,
+      "tag": "0001_initial_schema",
+      "breakpoints": true
+    }
+  ]
+}
